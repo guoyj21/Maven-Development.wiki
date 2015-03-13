@@ -1,3 +1,0 @@
-* asdfasdfas
-* adsfasdfa
-* asdfasdfa
